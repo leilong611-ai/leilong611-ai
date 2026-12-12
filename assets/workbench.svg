@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="260" viewBox="0 0 1280 260">
+<title>William — Tools for everyday work</title>
+<defs><pattern id="g" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="13" cy="13" r="1.3" fill="#354660"/></pattern></defs>
+<rect width="1280" height="260" rx="24" fill="#101d30"/><rect x="620" width="660" height="260" fill="url(#g)"/>
+<g font-family="Arial, sans-serif"><text x="54" y="63" fill="#66e6c4" font-size="22" letter-spacing="5">WILLIAM / OPEN SOURCE</text>
+<text x="50" y="142" fill="#f4f6fa" font-weight="700" font-size="56">Tools for everyday work</text>
+<text x="54" y="205" fill="#b9cee3" font-size="26">WeChat   +   Codex     /     Audio     /     macOS</text></g>
+<g fill="none" stroke-width="9" stroke-linejoin="round" stroke-linecap="round">
+<path stroke="#66e6c4" d="M750 78h86q15 0 15 15v55q0 15-15 15h-45l-32 25v-25h-9q-15 0-15-15V93q0-15 15-15Z M765 108l15 13-15 13m34 0h20"/>
+<path stroke="#a6bcff" d="M907 122v16m20-42v68m20-100v132m20-88v44m20-70v96m20-74v52m20-34v16"/>
+<rect x="1083" y="72" width="116" height="116" rx="26" stroke="#ffd38c"/><path stroke="#ffd38c" d="M1111 130l22 22 39-45"/></g></svg>
