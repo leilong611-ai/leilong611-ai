@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 项目反馈入口
+    url: https://github.com/leilong611-ai/weixin-codex-bridge/issues
+    about: 微信桥接相关问题请到对应仓库反馈
+  - name: Audio Review 反馈入口
+    url: https://github.com/leilong611-ai/audio-review/issues
+    about: 录音转写与校对相关问题请到对应仓库反馈
