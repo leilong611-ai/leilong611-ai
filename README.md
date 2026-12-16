@@ -28,10 +28,12 @@
 
 一个能置顶的像素风 Mac 待办小窗。写下今天想完成的几件事，做完就划掉。这个社区续作基于 [lijigang](https://github.com/lijigang) 的 MIT 项目，目前支持在 Apple 芯片 Mac 上从源码构建。
 
-[安装说明](https://github.com/leilong611-ai/JintianMeiBaihuo#安装) · [下一版计划](https://github.com/leilong611-ai/JintianMeiBaihuo/issues/1)
+[安装说明](https://github.com/leilong611-ai/JintianMeiBaihuo#安装) · [v1.1 开发进展](https://github.com/leilong611-ai/JintianMeiBaihuo/pull/1)
 
 ---
 
 **也在尝试**　[my-slide](https://github.com/leilong611-ai/my-slide) · 用 React 写演示文稿，附可运行的 OpenSlide 示例。
 
 **欢迎分享第一次试用的体验。** 你想完成什么，在哪一步卡住了？可以在 [微信桥](https://github.com/leilong611-ai/weixin-codex-bridge/issues) 或 [Audio Review](https://github.com/leilong611-ai/audio-review/issues) 留下系统版本和可复现的步骤。请用虚构样例，别贴登录信息、私人消息或真实录音。
+
+如果这些小工具对你有一点帮助，欢迎点个 ⭐ Star，也欢迎把项目分享给可能需要的朋友。
